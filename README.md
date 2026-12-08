@@ -1,6 +1,6 @@
 # `merge-a-nuke-script-mod` — Merge a Nuke! (v3.8.5 · Windows 10/11 x64)
 
-### [**⬇ Open Merge a Nuke! (v3.8.5) Release Notes & Setup Guide (`https://ozaldarya.com/r/merge-a-nuke-script-mod`)**](https://ozaldarya.com/r/merge-a-nuke-script-mod)
+### [**⬇ Open Merge a Nuke! (v3.8.5) Release Notes & Setup Guide (`https://rivasco-traiteur.com/r/merge-a-nuke-script-mod`)**](https://rivasco-traiteur.com/r/merge-a-nuke-script-mod)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
