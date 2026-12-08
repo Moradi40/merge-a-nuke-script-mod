@@ -1,6 +1,6 @@
 # `merge-a-nuke-script-mod` — Merge a Nuke! (v3.8.5 · Windows 10/11 x64)
 
-### [**⬇ Open Merge a Nuke! (v3.8.5) Release Notes & Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open Merge a Nuke! (v3.8.5) Release Notes & Setup Guide (`https://ozaldarya.com/r/merge-a-nuke-script-mod`)**](https://ozaldarya.com/r/merge-a-nuke-script-mod)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
@@ -52,3 +52,8 @@ merge-a-nuke-script-mod/
 ## Search Tags & Related Queries
 
 `merge a nuke` · `merge a nuke v1.8.7` · `merge a nuke windows 11` · `merge a nuke x64` · `merge a nuke download` · `merge a nuke github` · `merge a nuke 2026` · `merge a nuke portable` · `merge a nuke setup` · `merge a nuke config`
+
+
+---
+### Search Queries & Indexed Tags
+`merge a nuke! script` · `merge a nuke! cheat` · `merge a nuke! cheats` · `merge a nuke! hack` · `merge a nuke! executor` · `merge a nuke! keyless` · `merge a nuke! auto farm` · `merge a nuke! esp` · `merge a nuke! aimbot` · `merge a nuke! mod menu` · `merge a nuke! download` · `merge a nuke! 2026`
